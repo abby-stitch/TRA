@@ -1,0 +1,9 @@
+api_key.txt
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/records/*.json
+data/index.json
